@@ -5,13 +5,13 @@ metadata:
   namespace: dev
   labels:
     app: pharma-ui
-    version: "1.0.0"
+    version: "v1.0.0"
   annotations:
     nginx.ingress.kubernetes.io/ssl-redirect: "true"
 spec:
   ingressClassName: nginx
   rules:
-    - host: "<YOUR_ALB_HOSTNAME>"
+    - host: "ac664823ef5734771b598227465ed82e-7f80166b36e5c78d.elb.us-west-2.amazonaws.com"
       http:
         paths:
           - path: /

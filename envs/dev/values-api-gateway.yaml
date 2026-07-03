@@ -3,7 +3,7 @@ replicaCount: 1
 fullnameOverride: api-gateway
 
 image:
-  repository: <AWS_ACCOUNT_ID>.dkr.ecr.us-east-1.amazonaws.com/api-gateway
+  repository: 050752627266.dkr.ecr.us-west-2.amazonaws.com/api-gateway
   tag: v1.0.0
   pullPolicy: Always
 
@@ -15,7 +15,7 @@ service:
 ingress:
   enabled: true
   className: nginx
-  host: <YOUR_ALB_HOSTNAME>
+  host: ac664823ef5734771b598227465ed82e-7f80166b36e5c78d.elb.us-west-2.amazonaws.com
   path: /api
   pathType: Prefix
 
@@ -78,5 +78,5 @@ volumes:
 serviceAccount:
   create: true
   annotations:
-    eks.amazonaws.com/role-arn: arn:aws:iam::<AWS_ACCOUNT_ID>:role/pharma-dev-eks-role
+    eks.amazonaws.com/role-arn: arn:aws:iam::050752627266:role/pharma-dev-eks-role
   name: api-gateway
